@@ -1,0 +1,8 @@
+junction0-busd (0.1.0-1) unstable; urgency=medium
+
+  * Initial release.
+  * Unified system bus with TCP listener.
+  * Crash detection and subprocess regeneration.
+  * Status and version commands.
+
+ -- GenesisProjectZA <noreply@github.com>  Sat, 16 Aug 2025 00:00:00 +0000

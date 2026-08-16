@@ -1,0 +1,22 @@
+[Unit]
+Description=Junction0 Unified System Bus
+After=network.target dbus.service
+Requires=dbus.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/junction0-busd --port 9553
+Restart=always
+RestartSec=3
+WatchdogSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=junction0-busd
+
+# Sub-process crash recovery
+RestartPreventExitStatus=SIGKILL
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Install]
+WantedBy=multi-user.target

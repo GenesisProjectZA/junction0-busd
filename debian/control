@@ -1,0 +1,16 @@
+Source: junction0-busd
+Section: utils
+Priority: optional
+Maintainer: GenesisProjectZA <noreply@github.com>
+Build-Depends: debhelper-compat (= 13), cargo, rustc, dh-cargo
+Standards-Version: 4.6.2
+Homepage: https://github.com/GenesisProjectZA/junction0-busd
+
+Package: junction0-busd
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Junction0 Unified System Bus
+ Central IPC daemon for the Junction0 operating system.
+ Provides a unified message bus that consumes and unifies all
+ bus spawns under one process with crash recovery and
+ subprocess regeneration.
